@@ -3,7 +3,7 @@
 ```
 ╔══════════════════════════════════════════════════════════════════════════╗
 ║                                                                          ║
-║        AHMADOU N'DIAYE  ·  DFIR  ·  BLUE TEAM  ·  DETECTION ENG        ║
+║        AHMADOU N'DIAYE  ·  DFIR  ·  BLUE TEAM  ·  DETECTION ENG          ║
 ║                                                                          ║
 ╚══════════════════════════════════════════════════════════════════════════╝
 ```
@@ -11,8 +11,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmadoundiaye)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ndiayeahmadou911)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/ahmadoundiaye)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ndiayeahmadou911@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Amadoundiay&color=brightgreen&style=for-the-badge)
+
+**SOC & DFIR analyst** · Tunis → **Canada (outside Quebec)** · Francophone Mobility (C16) · open to SOC & DFIR roles
 
 </div>
 
@@ -37,77 +40,102 @@ The work in these repositories reflects that standard. Not aspirationally — de
 
 ## 🔴 Recent Investigations
 
+Six investigations, six published reports. Every report follows the same anatomy: what happened, how it was reconstructed, what the defender should do next.
+
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔴 MTS — High CPU Spike & Credential Stuffing Operation
-**Multi-objective attack** on a Domain Controller disguised as a performance issue.
-Cryptomining via Monero. LSASS credential dump via renamed Mimikatz function. Six malicious binaries deployed in **under two minutes**. Seven persistence mechanisms across services and scheduled tasks. LogonID correlation used to reconstruct the full attack session.
+**🔴 Warlock** — *1st place, CTF*
 
-`Microsoft Sentinel` `KQL` `LogonID Correlation` `DeviceEvents` `VirusTotal`
+Full domain compromise from a single phishing event.
 
-📄 [Investigation Report →](https://www.notion.so/Investigation-Report-HIGH-CPU-Observed-333169bd8bbf803aa323fecaaee4b21f)
+• **Entry** — one phishing email, full domain foothold<br>
+• **Credentials** — KeePass database harvested, WDigest enabled for cleartext passwords<br>
+• **Impact** — DC and backup server compromised, shadow copies deleted, `warlock.exe` pushed to multiple hosts at once
 
-</td>
-<td width="50%">
+`Splunk` `Active Directory` `Event log analysis` `Lateral movement`
 
-### 🔴 KCD-Web — Pre-Ransomware Staging
-**22-day compromise** of a healthcare provider.
-Two threat actors. LSASS credential dump. Java RDP brute forcer disguised as `svchost.exe`. Fake installer deploying a persistent beacon that ran for **55+ hours** before the ransomware command arrived.
-
-Caught during staging. Encryption never executed.
-
-`Splunk` `Sysmon` `Process GUID` `BAM Registry` `VirusTotal`
-
-📄 [Investigation Report →](https://www.notion.so/Investigation-Report-322169bd8bbf8090a2fae1afa6a30962)
+📄 **[Investigation report →](https://www.notion.so/Paging-Dr-Warlock-Reconstruction-of-a-Real-World-Active-Directory-Compromise-Featuring-Stealthy--2ee169bd8bbf80f6b7fcd4c67aa76ad2)**
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔴 MTS Ransomware — Double Extortion Operation
-**Multi-stage ransomware** with Neshta file infection across mts-contractorpc1.
-sfx-i386-amd64.exe master dropper delivering complete attack toolkit. Neshta spreading to every executable within minutes. BitLocker suspended, VHDs dismounted, all recovery destroyed. **Five days of staging** before encryption triggered on March 30.
+**🔴 KCD-Web** — *pre-ransomware staging*
 
-`Microsoft Sentinel` `KQL` `FileRenamed Analysis` `Neshta` `pay2key`
+22-day compromise of a healthcare provider. Caught during staging — encryption never executed.
 
-📄 [Investigation Report →](https://www.notion.so/CONFIDENTIAL-Incident-Response-Report-342169bd8bbf80e6b254f5a3b8a8d6d0)
+• **Dwell** — 22 days, two threat actors<br>
+• **Tradecraft** — LSASS dump, Java RDP brute forcer masquerading as `svchost.exe`, fake installer beacon alive 55+ hours<br>
+• **Outcome** — ransomware command arrived, encryption never ran
 
-</td>
-<td width="50%">
+`Splunk` `Sysmon` `Process GUID` `BAM registry`
 
-### 🔴 Warlock CTF — AD Domain Compromise *(1st Place)*
-**Full domain compromise** from a single phishing event.
-KeePass database harvested. WDigest enabled for cleartext credentials. DC and backup server compromised. Shadow copies deleted. `warlock.exe` deployed across multiple systems simultaneously.
-
-`Splunk` `Active Directory` `Event Log Analysis` `Lateral Movement Tracing`
-
-📄 [Investigation Report →](https://www.notion.so/Paging-Dr-Warlock-Reconstruction-of-a-Real-World-Active-Directory-Compromise-Featuring-Stealthy--2ee169bd8bbf80f6b7fcd4c67aa76ad2)
+📄 **[Investigation report →](https://www.notion.so/Investigation-Report-322169bd8bbf8090a2fae1afa6a30962)**
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔴 AMIRMAHDI — Credential Stuffing via Compromised Infrastructure
-Threat actor used a compromised server as a **pivot point** to test **277,000+ stolen credentials** against Steam, ExpressVPN, and IPVanish — making criminal activity appear to originate from a trusted network.
+**🔴 MTS Ransomware** — *double extortion*
 
-`Splunk` `Sysmon` `Authentication Analysis` `Threat Actor Attribution`
+Multi-stage ransomware with Neshta file infection across `mts-contractorpc1`.
 
-📄 [Investigation Report →](https://www.notion.so/INCIDENT-REPORT-ID-1276-313169bd8bbf800295fae5a8b6bd544e)
+• **Delivery** — `sfx-i386-amd64.exe` master dropper carrying the full toolkit<br>
+• **Spread** — Neshta infected every executable on the host within minutes<br>
+• **Impact** — BitLocker suspended, VHDs dismounted, recovery destroyed; five days of staging before encryption triggered
+
+`Microsoft Sentinel` `KQL` `FileRenamed analysis` `Neshta` `pay2key`
+
+📄 **[Investigation report →](https://www.notion.so/CONFIDENTIAL-Incident-Response-Report-342169bd8bbf80e6b254f5a3b8a8d6d0)**
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🟠 TA577 — Malware Analysis
-End-to-end analysis of a malicious ZIP attributed to **TA577**.
-JavaScript stager → DLL download from 3 attacker-controlled domains → process injection into `SearchProtocolHost.exe` → C2 beaconing every 3 minutes.
+**🔴 MTS** — *credential stuffing*
 
-`Static Analysis` `Dynamic Analysis` `CAPA` `ANY.RUN` `VirusTotal`
+Multi-objective attack on a Domain Controller, disguised as a performance issue.
 
-📄 [Lab Report →](./labs/ta577-malware-analysis)
+• **Cover** — Monero cryptomining made it look like a CPU problem<br>
+• **Tradecraft** — LSASS dump through a renamed Mimikatz function; six binaries in under two minutes; seven persistence mechanisms across services and scheduled tasks<br>
+• **Detection** — LogonID correlation rebuilt the entire attacker session
+
+`Microsoft Sentinel` `KQL` `LogonID correlation` `DeviceEvents` `VirusTotal`
+
+📄 **[Investigation report →](https://www.notion.so/Investigation-Report-HIGH-CPU-Observed-333169bd8bbf803aa323fecaaee4b21f)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🔴 AMIRMAHDI** — *credential stuffing*
+
+A compromised server used as a pivot, so the criminal activity appeared to come from a trusted network.
+
+• **Pivot** — attacker-controlled access from a legitimate-looking host<br>
+• **Scale** — 277,000+ stolen credentials tested against Steam, ExpressVPN and IPVanish<br>
+• **Attribution** — infrastructure and authentication patterns correlated across sources
+
+`Splunk` `Sysmon` `Authentication analysis` `Threat actor attribution`
+
+📄 **[Investigation report →](https://www.notion.so/INCIDENT-REPORT-ID-1276-313169bd8bbf800295fae5a8b6bd544e)**
+
+</td>
+<td width="50%" valign="top">
+
+**🟠 TA577** — *malware analysis*
+
+End-to-end analysis of a malicious ZIP attributed to TA577.
+
+• **Delivery** — JavaScript stager inside the ZIP<br>
+• **Chain** — DLL pulled from three attacker-controlled domains, injected into `SearchProtocolHost.exe`<br>
+• **C2** — beaconing every 3 minutes
+
+`Static analysis` `Dynamic analysis` `CAPA` `ANY.RUN` `VirusTotal`
+
+📄 **[Lab report →](https://github.com/Amadoundiay/SOC-Labs)**
 
 </td>
 </tr>
@@ -121,11 +149,11 @@ JavaScript stager → DLL download from 3 attacker-controlled domains → proces
 
 | Metric | Value |
 |--------|-------|
-| 🔴 Critical Investigations Completed | 5 |
-| 🛠️ DFIR Techniques Mastered | 15+ |
-| 📋 MITRE ATT&CK Techniques Documented | 30+ |
-| 🔎 Telemetry Sources Pivoted Across | 7 |
-| 🏆 CTF Placements | 1st Place (Warlock) |
+| 🔴 Critical investigations published | 6 |
+| 🛠️ DFIR techniques mastered | 15+ |
+| 📋 MITRE ATT&CK techniques documented | 30+ |
+| 🔎 Telemetry sources pivoted across | 7 |
+| 🏆 CTF placements | 1st place (Warlock) |
 
 </div>
 
@@ -135,57 +163,49 @@ JavaScript stager → DLL download from 3 attacker-controlled domains → proces
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚨 DFIR Incident Reports
-Professional-grade forensic investigations reconstructing real intrusion scenarios from raw telemetry. Every report includes full attack chain, IOC extraction, 5W1H analysis, and client-facing recommendations.
+**🚨 DFIR incident reports**
 
-📂 **[DFIR-Incident-Reports →](https://github.com/Amadoundiay/DFIR-Report)**
+Professional-grade forensic investigations reconstructing real intrusion scenarios from raw telemetry. Every report includes the full attack chain, IOC extraction, 5W1H analysis and client-facing recommendations.
 
-</td>
-<td width="50%">
-
-### 🔬 SOC Investigation Labs
-Structured threat detection exercises covering phishing forensics, BEC analysis, network forensics, and malware analysis — written to analyst standards.
-
-📂 **[SOC-Investigation-Labs →](https://github.com/Amadoundiay/SOC-Labs)**
+📂 **[DFIR-Report →](https://github.com/Amadoundiay/DFIR-Report)**
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🛡️  IRIS(Incident Response Intelligence System) - Compromise Assessment Solution *(EY Internship)
+**🔬 SOC investigation labs**
 
-Automated compromise assessment platform reducing forensic investigation 
-time from 4 hours to under 20 minutes.
+Structured threat detection exercises covering phishing forensics, BEC analysis, network forensics and malware analysis — written to analyst standards.
 
-## What it does
-- Collects 8 forensic artifact types via KAPE
-- Applies 55 MITRE ATT&CK detection rules across Windows and Linux
-- AI-powered attack chain reconstruction via Claude API
-- Generates technical and executive reports automatically
-- Cross-platform dashboard with SQLite case management
-
-## Detection results
-| Scenario       | Findings | Critical | Detection Rate |
-|----------------|----------|----------|----------------|
-| Ransomware     | 336      | 81       | 92%            |
-| Credential Theft | 86     | 18       | 88%            |
-| APT Simulation | 278      | 103      | 92%            |
-| Linux Persistence | 18    | 8        | 85%            |
-
-</td>
-<td width="50%">
-
-### 📡 Detection Engineering
-Custom Sysmon configurations and Wazuh detection rules built from real attack simulations — covering credential dumping, defense evasion, persistence, and C2 beaconing patterns observed in live investigations.
-
-`Sysmon` `Wazuh` `SIGMA` `MITRE ATT&CK`
+📂 **[SOC-Labs →](https://github.com/Amadoundiay/SOC-Labs)**
 
 </td>
 </tr>
 </table>
+
+### 🛡️ IRIS — Incident Response Intelligence System
+
+<sub>*Compromise assessment platform built during my DFIR internship at EY.*</sub>
+
+Automated compromise assessment: **KAPE** collects 8 forensic artifact types → normalization → **55 MITRE ATT&CK detection rules** across Windows and Linux → AI-assisted attack chain reconstruction → technical and executive reports, in a cross-platform dashboard with SQLite case management.
+
+> **Investigation time: ~4 hours → 20–25 minutes.**
+
+| Scenario | Findings | Critical | Detection rate |
+|----------------|----------|----------|----------------|
+| Ransomware | 336 | 81 | 92% |
+| Credential theft | 86 | 18 | 88% |
+| APT simulation | 278 | 103 | 92% |
+| Linux persistence | 18 | 8 | 85% |
+
+<sub>Detection rate = rules fired against the simulated techniques, per scenario.</sub>
+
+### 📡 Detection Engineering
+
+Custom Sysmon configurations and Wazuh detection rules built from real attack simulations — covering credential dumping, defense evasion, persistence and C2 beaconing patterns observed in live investigations.
+
+`Sysmon` `Wazuh` `SIGMA` `MITRE ATT&CK`
 
 ---
 
@@ -236,37 +256,41 @@ Every investigation follows a structured, evidence-first approach:
 
 | Technique | Application |
 |-----------|------------|
-| **LogonID Correlation** | Connect entire attacker session across telemetry sources in one query |
-| **Process GUID Pivoting** | Track full attack chain through legitimate parent processes |
+| **LogonID Correlation** | Connect an entire attacker session across telemetry sources in one query |
+| **Process GUID Pivoting** | Track the full attack chain through legitimate parent processes |
 | **BAM Registry Analysis** | Recover execution artifacts after Sysmon termination |
 | **Cross-Investigation Correlation** | Link threat actor infrastructure across multiple incidents |
 
 ---
 
-## 📜 Certifications & Training
+## 📜 Certifications
 
 | Credential | Status |
 |-----------|--------|
 | CompTIA Security+ | ✅ Completed |
-| EY Cybersecurity Internship | 🔄 Active |
-| GCIH (GIAC Certified Incident Handler) | 🎯 Target |
+| Microsoft SC-200 — Security Operations Analyst | ✅ Completed |
+| (ISC)² CC — Certified in Cybersecurity | ✅ Completed |
+| TryHackMe SOC Analyst Level 1 (SAL1) | ✅ Completed |
+| OSCP (OffSec) | 🎯 In progress |
 
 ---
 
 ## 🌍 Community
 
-**MyDFIR Community — Moderator** 
-Active contributor to the SOC and DFIR community — presenting live investigation walkthroughs, mentoring analysts on methodology, and running collaborative investigation exercises to build communication and reporting skills alongside technical depth.
+**MyDFIR Community — Moderator** *(selected by founder Steven Mah)*
 
+I review junior analysts' investigation reports and give structured feedback on methodology and reporting: what the evidence actually supports, where the reasoning jumps, what a client would need to read. I also answer beginner questions and take part in collaborative investigation exercises.
+
+Mentoring forces you to justify every step of an investigation — which is the fastest way to find the holes in your own.
 
 ---
 
 <div align="center">
 
-**Currently interning at EY Cybersecurity Division**
-Building a production-grade Compromise Assessment Solution
+**SOC Analyst intern at DefensyLab** — building a Windows/Linux SOC with Wazuh and Sysmon, and automating triage with Tines under human approval.
 
-📩 Open to **SOC Analyst** and **DFIR** opportunities — remote roles in 🇫🇷 France · 🇬🇧 UK · 🇺🇸 US
+📩 Open to **SOC Analyst** and **DFIR** roles in **Canada (outside Quebec)** — Francophone Mobility (C16), LMIA-exempt.
+
 [Let's connect →](https://www.linkedin.com/in/ahmadoundiaye)
 
 </div>
