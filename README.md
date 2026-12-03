@@ -10,7 +10,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmadoundiaye)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ndiayeahmadou911)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/ahmadoundiaye)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ndiayeahmadou911@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Amadoundiay&color=brightgreen&style=for-the-badge)
@@ -277,7 +276,7 @@ Every investigation follows a structured, evidence-first approach:
 
 ## 🌍 Community
 
-**MyDFIR Community — Moderator** *(selected by founder Steven Mah)*
+**MyDFIR Community — Moderator** 
 
 I review junior analysts' investigation reports and give structured feedback on methodology and reporting: what the evidence actually supports, where the reasoning jumps, what a client would need to read. I also answer beginner questions and take part in collaborative investigation exercises.
 
