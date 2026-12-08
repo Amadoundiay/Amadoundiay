@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Ahmadou N'Diaye, SOC and DFIR analyst. Six investigation reports, three SOC labs, open to roles in Canada outside Quebec." width="100%"/>
+<img src="assets/hero.svg" alt="Ahmadou N'Diaye, SOC and DFIR analyst. Six investigation reports, three SOC labs, open to remote and relocation." width="100%"/>
 
 <br/>
 
@@ -28,7 +28,7 @@
 | Area | Summary |
 |---|---|
 | **Targeting** | SOC Analyst, DFIR and Detection Engineering roles |
-| **Where** | Tunis, moving to **Canada (outside Quebec)** · Francophone Mobility (C16) · LMIA-exempt |
+| **Where** | Tunis · open to **remote, Europe or Canada** (relocation) · Canada path: **Francophone Mobility (C16)**, LMIA-exempt |
 | **What I do** | Reconstruct intrusions from raw telemetry, write them up as client-ready reports, then turn the findings into detections and automation |
 | **Proof** | 6 investigation reports · 🥇 1st place CTF · a live client-style debrief · IRIS, a compromise-assessment platform built at EY (~4 h → 20–25 min) · moderator at MyDFIR |
 | **Daily drivers** | Microsoft Sentinel and Defender (KQL) · Splunk · Wazuh · Sysmon · Python · PowerShell |
@@ -458,7 +458,7 @@ Mentoring forces you to justify every step of an investigation, which is the fas
 
 **SOC Analyst intern at DefensyLab**: building a Windows/Linux SOC with Wazuh and Sysmon, and automating triage with Tines under human approval.
 
-📩 Open to **SOC Analyst** and **DFIR** roles in **Canada (outside Quebec)** · Francophone Mobility (C16), LMIA-exempt
+📩 Open to **SOC Analyst** and **DFIR** roles · remote, Europe, or **Canada** (Francophone Mobility **C16**, LMIA-exempt)
 
 [**Let's connect →**](https://www.linkedin.com/in/ahmadoundiaye)
 
