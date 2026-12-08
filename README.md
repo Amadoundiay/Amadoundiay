@@ -219,7 +219,7 @@ Automated compromise assessment, from raw artifacts to a report an executive can
 ```mermaid
 flowchart LR
     A["KAPE<br/>8 artifact types"] --> B["Normalization"]
-    B --> C["55 MITRE ATT#38;CK<br/>detection rules<br/>Windows + Linux"]
+    B --> C["55 MITRE ATT&CK<br/>detection rules<br/>Windows + Linux"]
     C --> D["AI-assisted attack<br/>chain reconstruction"]
     D --> E["Technical and<br/>executive reports"]
     D --> F["Cross-platform dashboard<br/>SQLite case management"]

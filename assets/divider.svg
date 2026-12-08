@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="8" viewBox="0 0 1000 8" role="presentation">
+<defs><linearGradient id="g"><stop offset="0" stop-color="#F5B93A" stop-opacity="0"/><stop offset=".5" stop-color="#F5B93A"/><stop offset="1" stop-color="#F5B93A" stop-opacity="0"/></linearGradient></defs>
+<style>.s{animation:go 7s linear infinite}@keyframes go{from{transform:translateX(-240px)}to{transform:translateX(1000px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="3.5" width="1000" height="1" fill="#8B98B5" fill-opacity=".28"/>
+<rect class="s" x="0" y="3" width="240" height="2" fill="url(#g)"/>
+</svg>
