@@ -1,0 +1,8 @@
+# Normalise line endings so commits stop reporting CRLF rewrites and diffs stay clean.
+* text=auto eol=lf
+
+# Binary assets are never normalised.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary

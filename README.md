@@ -462,6 +462,8 @@ Mentoring forces you to justify every step of an investigation, which is the fas
 
 [**Let's connect →**](https://www.linkedin.com/in/ahmadoundiaye)
 
+<sub>CV: [EN](cv/CV_Ahmadou_Ndiaye_EN.pdf) · [FR](cv/CV_Ahmadou_Ndiaye_FR.pdf)</sub>
+
 <sub>More work: [DFIR-Report](https://github.com/Amadoundiay/DFIR-Report) · [SOC-Labs](https://github.com/Amadoundiay/SOC-Labs)</sub>
 
 </div>
