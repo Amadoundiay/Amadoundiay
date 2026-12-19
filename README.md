@@ -28,7 +28,7 @@
 | Area | Summary |
 |---|---|
 | **Targeting** | SOC Analyst, DFIR and Detection Engineering roles |
-| **Where** | Tunis · open to **remote, Europe or Canada** (relocation) · Canada path: **Francophone Mobility (C16)**, LMIA-exempt |
+| Where | Tunis · open to Abidjan, Côte d'Ivoire and francophone Africa · remote, Europe or Canada (relocation) · Canada path: Francophone Mobility (C16) — conditions to verify |
 | **What I do** | Reconstruct intrusions from raw telemetry, write them up as client-ready reports, then turn the findings into detections and automation |
 | **Proof** | 6 investigation reports · 🥇 1st place CTF · a live client-style debrief · IRIS, a compromise-assessment platform built at EY (~4 h → 20–25 min) · moderator at MyDFIR |
 | **Daily drivers** | Microsoft Sentinel and Defender (KQL) · Splunk · Wazuh · Sysmon · Python · PowerShell |
